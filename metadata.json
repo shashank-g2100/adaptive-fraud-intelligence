@@ -1,0 +1,6 @@
+{
+  "name": "Adaptive Fraud Intelligence",
+  "description": "An Adaptive and Explainable Temporal-Contextual Framework for Credit Card Fraud Detection Under Concept Drift.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
